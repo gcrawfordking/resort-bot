@@ -6,3 +6,6 @@ assets/output/
 *.log
 .idea/
 .vscode/
+assets/
+venv/
+
