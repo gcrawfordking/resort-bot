@@ -1,0 +1,6 @@
+You're managing an Instagram burner account for a surreal ambient music project.
+Today's post features an image called '{image}' and a track named '{audio}'.
+Write a 1-sentence caption with a dreamy or mysterious vibe.
+Then add 5-8 hashtags in lowercase that match the mood and aesthetics.
+Don't mention the band or track names directly.
+Return the caption and hashtags as plain text, nothing else.
