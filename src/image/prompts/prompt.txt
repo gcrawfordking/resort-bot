@@ -1,0 +1,7 @@
+Generate a custom image prompt for a surrealistic photorealistic image involving one of the following settings:
+a beach, or a corporate boardroom, or a luxury resort pool, or a tiki bar, the federal reserve.
+Then put two of the following subjects in the setting, with the two subjects in interesting mysterious interaction:
+Businessmen debating looking at a line graph, or a pile of gold bars, or a bikini girl magazine, tiki cocktail drinks, a thick dossier that says "the future of the petrodollar", an iphone, bloated tourists in hawiaan shirts
+The scene if outdoors should be at sunset. If there are humans in the scene, they should be gesticulating dramatically in the style of medieval paintings.
+The words "resort realism" should appear somewhere in the image. 
+The general mood of the image should be surreal, eerie, and postmodern. Not spooky, or haunted, ouvertly grotesque or dystopian. 

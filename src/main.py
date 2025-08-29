@@ -1,20 +1,26 @@
-import os
-from dotenv import load_dotenv
-from video.merge import merge_image_audio_to_video
-from caption.generate import generate_caption
+import asyncio
+import logging
+from image.carousel import generate_carousel_post
 
-load_dotenv()
-
-image = "assets/images/drumMachineSolo.jpg"     # use your file name
-audio = "assets/audio/nyc_sludgeClav.mp3"
-output = "assets/output/sample_video.mp4"
-
-caption = generate_caption(
-    os.path.basename(audio),
-    os.path.basename(image),
-    prompt_name="default"  # Replace with account theme name later
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(name)s: %(message)s"
 )
 
-print("\n📝 Generated Caption:\n", caption)
+async def main():
+    """
+    Generates multiple Instagram-ready carousel posts in parallel.
+    """
+    total_posts = 3  # <-- change this to however many carousels you want
+    tasks = [generate_carousel_post(i + 1) for i in range(total_posts)]
+    manifests = await asyncio.gather(*tasks)
 
-#merge_image_audio_to_video(image, audio, output)
+    logging.info("=== Generated Posts ===")
+    for m in manifests:
+        logging.info(f"\nPost {m['post_id']}")
+        logging.info(f"Caption: {m['caption']}")
+        logging.info(f"Images: {m['images']}")
+        logging.info(f"Manifest: {m['post_id']}_manifest.json")
+
+if __name__ == "__main__":
+    asyncio.run(main())
